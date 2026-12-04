@@ -59,11 +59,11 @@
        xlink:href="#linearGradient6"
        id="radialGradient3"
        gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(0.76798966,2.9055887e-4,-1.4505873e-4,0.38341089,-12.412454,-8.7753403)"
-       cx="24.000248"
-       cy="49.321674"
-       fx="24.000248"
-       fy="49.321674"
+       gradientTransform="matrix(0.66209326,-0.38915385,0.22182336,0.37740281,-20.030763,2.8157379)"
+       cx="29.020035"
+       cy="48.166428"
+       fx="29.020035"
+       fy="48.166428"
        r="24" />
     <linearGradient
        id="linearGradient6"
@@ -74,11 +74,11 @@
          id="stop6-2" />
       <stop
          style="stop-color:#174975;stop-opacity:1;"
-         offset="0.61406881"
+         offset="0.50216782"
          id="stop4-1" />
       <stop
-         style="stop-color:#d9e8f7;stop-opacity:1;"
-         offset="0.99467355"
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0.95910585"
          id="stop1-9" />
     </linearGradient>
   </defs>
@@ -91,11 +91,11 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="13.734912"
-     inkscape:cx="2.184215"
-     inkscape:cy="4.5504479"
-     inkscape:window-width="1280"
-     inkscape:window-height="952"
+     inkscape:zoom="38.848198"
+     inkscape:cx="5.0324085"
+     inkscape:cy="4.324525"
+     inkscape:window-width="1920"
+     inkscape:window-height="985"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"

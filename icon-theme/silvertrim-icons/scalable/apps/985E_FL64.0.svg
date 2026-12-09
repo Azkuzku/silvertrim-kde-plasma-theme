@@ -25,9 +25,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="4.0063434"
-     inkscape:cx="98.968051"
-     inkscape:cy="71.636395"
+     inkscape:zoom="0.35411407"
+     inkscape:cx="-755.40629"
+     inkscape:cy="485.71919"
      inkscape:window-width="1920"
      inkscape:window-height="985"
      inkscape:window-x="0"
@@ -56,7 +56,7 @@
        inkscape:collect="always">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
-         offset="0"
+         offset="0.25034201"
          id="stop16" />
       <stop
          style="stop-color:#3c460a;stop-opacity:1;"
@@ -72,7 +72,7 @@
        inkscape:collect="always">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
-         offset="0"
+         offset="0.27496579"
          id="stop4" />
       <stop
          style="stop-color:#3c460a;stop-opacity:1;"
@@ -138,7 +138,7 @@
        inkscape:collect="always">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
-         offset="0"
+         offset="0.25581396"
          id="stop9" />
       <stop
          style="stop-color:#3c460a;stop-opacity:1;"
@@ -154,7 +154,7 @@
        inkscape:collect="always">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
-         offset="0"
+         offset="0.26538989"
          id="stop6" />
       <stop
          style="stop-color:#3c460a;stop-opacity:1;"
@@ -170,7 +170,7 @@
        inkscape:collect="always">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
-         offset="0.11868687"
+         offset="0.34303707"
          id="stop1" />
       <stop
          style="stop-color:#973c00;stop-opacity:1;"
@@ -190,7 +190,7 @@
        fx="15.749016"
        fy="31.142794"
        r="12.960245"
-       gradientTransform="matrix(0.95625792,1.203793,-2.0541655,1.6317686,63.411372,-58.360258)"
+       gradientTransform="matrix(0.95625792,1.203793,-2.0541655,1.6317686,63.804149,-58.013392)"
        gradientUnits="userSpaceOnUse" />
     <radialGradient
        inkscape:collect="always"
@@ -288,7 +288,7 @@
     <path
        id="path15"
        style="fill:url(#radialGradient2);fill-opacity:1;stroke:#000000;stroke-width:1.2;stroke-dasharray:none;stroke-opacity:1"
-       d="M 38.453938,24.639606 C 35.057257,36.824129 16.100836,48.159886 10.607223,44.452747 5.1136094,40.745607 8.5317496,18.924478 18.559807,11.214868 c 3.17115,-2.4379916 8.928365,-3.6261446 14.421978,0.081 5.493614,3.707139 6.546278,9.49066 5.472153,13.343743 z"
+       d="M 38.846715,24.986472 C 35.450034,37.170995 16.493613,48.506752 11,44.799613 5.5063867,41.092473 8.9245269,19.271344 18.952584,11.561734 c 3.17115,-2.4379916 8.928365,-3.6261446 14.421978,0.081 5.493614,3.707139 6.546278,9.49066 5.472153,13.343743 z"
        sodipodi:nodetypes="sssss" />
     <path
        id="path16"

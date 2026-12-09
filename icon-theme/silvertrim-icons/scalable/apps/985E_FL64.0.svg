@@ -25,11 +25,11 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="1.4164563"
-     inkscape:cx="-134.84355"
-     inkscape:cy="180.37973"
+     inkscape:zoom="4.0063434"
+     inkscape:cx="98.968051"
+     inkscape:cy="71.636395"
      inkscape:window-width="1920"
-     inkscape:window-height="1004"
+     inkscape:window-height="985"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -187,8 +187,8 @@
        id="radialGradient2"
        cx="22.610643"
        cy="30.896994"
-       fx="22.610643"
-       fy="30.896994"
+       fx="15.749016"
+       fy="31.142794"
        r="12.960245"
        gradientTransform="matrix(0.95625792,1.203793,-2.0541655,1.6317686,63.411372,-58.360258)"
        gradientUnits="userSpaceOnUse" />
@@ -200,8 +200,8 @@
        gradientTransform="matrix(0.12274513,0.61607705,-1.2406838,-0.05670318,62.419286,-6.9877616)"
        cx="22.334799"
        cy="34.787891"
-       fx="22.334799"
-       fy="34.787891"
+       fx="16.685837"
+       fy="36.304974"
        r="12.960245" />
     <radialGradient
        inkscape:collect="always"
@@ -209,10 +209,10 @@
        id="radialGradient8"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(-0.62495959,-0.06358316,0.17446812,1.2296635,50.200855,-20.229607)"
-       cx="26.484444"
-       cy="30.669516"
-       fx="26.484444"
-       fy="30.669516"
+       cx="26.168074"
+       cy="31.910192"
+       fx="38.139156"
+       fy="28.23266"
        r="12.960245" />
     <radialGradient
        inkscape:collect="always"
@@ -222,8 +222,8 @@
        gradientTransform="matrix(-0.5457882,-0.59603102,-0.78799349,0.96662812,70.745002,0.1107717)"
        cx="29.646917"
        cy="32.441971"
-       fx="29.646917"
-       fy="32.441971"
+       fx="36.959072"
+       fy="35.925888"
        r="12.960245" />
     <radialGradient
        inkscape:collect="always"
@@ -329,7 +329,7 @@
     <path
        id="path19"
        style="fill:url(#radialGradient9);fill-opacity:1;stroke:#000000;stroke-width:1.2;stroke-dasharray:none;stroke-opacity:1"
-       d="M 23.432105,11.543274 C 20.970064,17.723488 19.06276,27.399038 22.532094,28.224575 26.001425,29.05011 39.897295,20.238293 35.917096,12.886526 34.658448,10.561694 34.048202,9.4712315 30.57887,8.6456943 27.109542,7.8201614 24.176975,9.6735001 23.432105,11.543274 Z"
+       d="M 22.000001,13.227322 C 19.53796,19.407536 19.06276,27.399038 22.532094,28.224575 26.001425,29.05011 39.897295,20.238293 35.917096,12.886526 34.658448,10.561694 34.048202,9.4712315 30.57887,8.6456943 27.109542,7.8201614 22.744871,11.357548 22.000001,13.227322 Z"
        sodipodi:nodetypes="sssss" />
   </g>
 </svg>

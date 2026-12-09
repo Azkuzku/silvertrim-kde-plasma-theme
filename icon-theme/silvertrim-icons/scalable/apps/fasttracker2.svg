@@ -25,11 +25,11 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="4.5641678"
-     inkscape:cx="10.078508"
-     inkscape:cy="41.957265"
-     inkscape:window-width="1280"
-     inkscape:window-height="952"
+     inkscape:zoom="2.2820839"
+     inkscape:cx="-43.6005"
+     inkscape:cy="106.48162"
+     inkscape:window-width="1920"
+     inkscape:window-height="985"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -65,8 +65,8 @@
        gradientTransform="matrix(0.92674859,3.5062325e-4,-1.750453e-4,0.46266967,-16.241689,-11.623302)"
        cx="24.000248"
        cy="49.321674"
-       fx="24.000248"
-       fy="49.321674"
+       fx="19.488295"
+       fy="47.092472"
        r="24" />
     <linearGradient
        id="linearGradient6"
@@ -76,7 +76,7 @@
          offset="0"
          id="stop6-2" />
       <stop
-         style="stop-color:#005ca1;stop-opacity:1;"
+         style="stop-color:#00447b;stop-opacity:1;"
          offset="0.54960471"
          id="stop4-1" />
       <stop

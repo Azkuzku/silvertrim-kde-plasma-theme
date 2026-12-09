@@ -62,8 +62,8 @@
        gradientTransform="matrix(0.76798966,2.9055887e-4,-1.4505873e-4,0.38341089,-12.412454,-8.7753403)"
        cx="29.192385"
        cy="48.225853"
-       fx="29.192385"
-       fy="48.225853"
+       fx="25.305304"
+       fy="33.532406"
        r="24" />
     <linearGradient
        id="linearGradient6"
@@ -91,9 +91,9 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="27.469823"
-     inkscape:cx="10.46603"
-     inkscape:cy="12.158797"
+     inkscape:zoom="2.8284271"
+     inkscape:cx="-125.68823"
+     inkscape:cy="88.388347"
      inkscape:window-width="1920"
      inkscape:window-height="985"
      inkscape:window-x="0"

@@ -25,9 +25,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="0.50079292"
-     inkscape:cx="-342.45692"
-     inkscape:cy="273.56617"
+     inkscape:zoom="1.4164563"
+     inkscape:cx="-17.296686"
+     inkscape:cy="178.61476"
      inkscape:window-width="1920"
      inkscape:window-height="985"
      inkscape:window-x="0"
@@ -56,15 +56,19 @@
        inkscape:collect="always">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
-         offset="0.25034201"
+         offset="0.16552669"
          id="stop16" />
       <stop
-         style="stop-color:#3c460a;stop-opacity:1;"
-         offset="0.65189457"
+         style="stop-color:#7a8d13;stop-opacity:1;"
+         offset="0.42344037"
          id="stop17" />
       <stop
+         style="stop-color:#3c460a;stop-opacity:1;"
+         offset="0.60296506"
+         id="stop22" />
+      <stop
          style="stop-color:#ffffff;stop-opacity:1;"
-         offset="1"
+         offset="0.9384405"
          id="stop18" />
     </linearGradient>
     <linearGradient
@@ -75,9 +79,13 @@
          offset="0.27496579"
          id="stop4" />
       <stop
-         style="stop-color:#3c460a;stop-opacity:1;"
-         offset="0.65189457"
+         style="stop-color:#7a8d13;stop-opacity:1;"
+         offset="0.55887133"
          id="stop5" />
+      <stop
+         style="stop-color:#3c460a;stop-opacity:1;"
+         offset="0.7274521"
+         id="stop20" />
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
          offset="1"
@@ -157,9 +165,13 @@
          offset="0.26538989"
          id="stop6" />
       <stop
-         style="stop-color:#3c460a;stop-opacity:1;"
+         style="stop-color:#7a8d13;stop-opacity:1;"
          offset="0.65189457"
          id="stop7" />
+      <stop
+         style="stop-color:#3c460a;stop-opacity:1;"
+         offset="0.77669966"
+         id="stop21" />
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
          offset="1"
@@ -173,9 +185,13 @@
          offset="0.34303707"
          id="stop1" />
       <stop
-         style="stop-color:#973c00;stop-opacity:1;"
+         style="stop-color:#fa6300;stop-opacity:1;"
          offset="0.65189457"
          id="stop3" />
+      <stop
+         style="stop-color:#973c00;stop-opacity:1;"
+         offset="0.82594728"
+         id="stop19" />
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
          offset="1"
@@ -198,10 +214,10 @@
        id="radialGradient6"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.12274513,0.61607705,-1.2406838,-0.05670318,62.419286,-6.9877616)"
-       cx="22.334799"
-       cy="34.787891"
-       fx="16.685837"
-       fy="36.304974"
+       cx="24.272352"
+       cy="38.203609"
+       fx="18.623388"
+       fy="39.720692"
        r="12.960245" />
     <radialGradient
        inkscape:collect="always"
@@ -209,10 +225,10 @@
        id="radialGradient8"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(-0.62495959,-0.06358316,0.17446812,1.2296635,50.200855,-20.229607)"
-       cx="26.168074"
-       cy="31.910192"
-       fx="38.139156"
-       fy="28.23266"
+       cx="26.243017"
+       cy="35.536415"
+       fx="38.214104"
+       fy="31.858883"
        r="12.960245" />
     <radialGradient
        inkscape:collect="always"

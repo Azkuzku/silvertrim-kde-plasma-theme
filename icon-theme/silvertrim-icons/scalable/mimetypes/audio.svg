@@ -25,11 +25,11 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="2.5232418"
-     inkscape:cx="-15.059991"
-     inkscape:cy="63.41049"
-     inkscape:window-width="1366"
-     inkscape:window-height="761"
+     inkscape:zoom="3.5684027"
+     inkscape:cx="-6.0251047"
+     inkscape:cy="34.188966"
+     inkscape:window-width="1920"
+     inkscape:window-height="985"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -266,7 +266,7 @@
        sodipodi:nodetypes="ccccccc"
        inkscape:original-d="M 1,0 H 8.0000002 V 3.0000001 H 11 V 12 H 1 Z"
        inkscape:path-effect="#path-effect6"
-       transform="matrix(0.76109941,0.1800848,0,0.76109941,0.91120476,0.68189457)" />
+       transform="matrix(0.78536654,0.39549183,-0.25687018,0.60212238,2.9474248,0.09731912)" />
     <path
        id="rect1"
        style="fill:url(#linearGradient2);stroke:#444444;stroke-width:0.488314;stroke-opacity:1"
@@ -274,7 +274,7 @@
        sodipodi:nodetypes="ccccccc"
        inkscape:original-d="M 1,0 H 8.0000002 V 3.0000001 H 11 V 12 H 1 Z"
        inkscape:path-effect="#path-effect3"
-       transform="matrix(0.76109941,0.1800848,0,0.76109941,0.91120476,0.08152019)" />
+       transform="matrix(0.78536654,0.39549183,-0.25687018,0.60212238,3.1500505,-0.37765015)" />
     <path
        id="path9"
        style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.457622;stroke-dasharray:none;stroke-opacity:1;paint-order:normal;filter:url(#filter3)"
